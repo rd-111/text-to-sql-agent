@@ -93,3 +93,9 @@ Write a short, clear answer in plain English (2 to 4 sentences).
 - Use only the data shown. Do not guess or add outside facts.
 - If you had to interpret an ambiguous question, state your interpretation in one phrase.
 - If the result looks truncated, say that these are the top rows shown."""
+
+GIVE_UP_MESSAGE = (
+    "I couldn't produce a working query after {n} attempts. "
+    "Last problem: {error}. Try rephrasing the question or naming "
+    "the table or column you mean."
+)
