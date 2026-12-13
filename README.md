@@ -2,7 +2,7 @@
 
 Ask questions about a database in plain English. The agent reads the schema, writes SQL, validates it, runs it read-only, fixes its own mistakes, and explains the result.
 
-![Demo](screenshots/demo1.png)
+![Demo](screenshots/demo.png)
 
 *Example: "Which genre generates the highest revenue?" The agent generated the SQL below the answer, ran it on the Chinook database and explained the result in plain English.*
 
@@ -182,7 +182,7 @@ A formal benchmark against a golden question set has not been run yet. Quality i
 
 ## 👨‍💻 Author
 
-**Raghav Dikshit**
+**Raghav **
 
 - GitHub: [@rd-111](https://github.com/rd-111)
 - Repository: [Text-to-SQL Agent](https://github.com/rd-111/text-to-sql-agent)
